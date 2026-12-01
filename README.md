@@ -28,7 +28,7 @@ mahmoud@ubuntu:~$ _
 <p><img src="https://skillicons.dev/icons?i=ts,js,php" alt="TypeScript, JavaScript, PHP"/></p>
 
 ### Frameworks & libraries
-<p><img src="https://skillicons.dev/icons?i=vue,laravel,express,nodejs,react,angular,wordpress" alt="Vue, Laravel, Express, Node.js, React, Angular, WordPress"/></p>
+<p><img src="https://skillicons.dev/icons?i=vue,laravel,symfony,nodejs,express,react,angular,wordpress" alt="Vue, Laravel, Symfony, Node.js, Express, React, Angular, WordPress"/></p>
 
 ### Databases & tools
 <p><img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,git,github,gitlab" alt="MySQL, MongoDB, Docker, Git, GitHub, GitLab"/></p>
