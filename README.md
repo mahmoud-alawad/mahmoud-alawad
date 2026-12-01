@@ -1,38 +1,69 @@
-### Hi there 👋
+<!-- Ubuntu-inspired profile: aubergine #2C001E · orange #E95420 -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:2C001E,55:77216F,100:E95420&text=Mahmoud%20Alawad&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=Full-Stack%20Developer%20%7C%20Vue.js%20%7C%20Laravel&descAlignY=62&descSize=16" alt="Mahmoud Alawad — Ubuntu-inspired banner" width="100%"/>
+  <br/>
+  <img src="https://img.shields.io/badge/OS-Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+  <img src="https://img.shields.io/badge/Focus-Web%20Development-2C001E?style=for-the-badge&logo=codeigniter&logoColor=white" alt="Web development"/>
+  <img src="https://img.shields.io/badge/Status-Building-77216F?style=for-the-badge&logo=github&logoColor=white" alt="Building"/>
+</div>
 
-<!--
-**mahmoud-alawad/mahmoud-alawad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-- 
-- 📫 How to reach me: 
--->
-- 🔭 I’m currently working on vuejs and laravel
-- 🌱 I’m currently learning php
+## $ whoami
 
+```bash
+mahmoud@ubuntu:~$ whoami
+Mahmoud Alawad
 
+mahmoud@ubuntu:~$ cat about.txt
+Building web applications with Vue.js and Laravel.
+Currently learning PHP and exploring better ways to build for the web.
 
-<br>
-<hr>
+mahmoud@ubuntu:~$ _
+```
 
-### 🔧 Tools & Technologies
+## $ tech --list
 
-[![Typescript](https://img.shields.io/badge/typescript%20-%23007ACC?&style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Javascript](https://img.shields.io/badge/javascript%20-%23323330?&style=flat&logo=javascript&logoColor=%23F7DF1E)](https://www.javascript.com/)
-[![Nodejs](https://img.shields.io/badge/node.js-green?&style=flat&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Php](https://img.shields.io/badge/php%20-%23007BCA?&style=flat&logo=php&logoColor=white)](https://www.php.net/)
-[![Express](https://img.shields.io/badge/express-green?&style=flat&logo=express&logoColor=white)](https://expressjs.com/)
-[![Laravel](https://img.shields.io/badge/laravel-35495E?&style=flat&logo=laravel&ogoColor=white)](https://www.laravel.com/)
-[![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)](https://wordpress.org/)
-[![React](https://img.shields.io/badge/react%20-%2320232a?&style=flat&logo=react&logoColor=%2361DAFB)](https://reactjs.org/)
-[![Vue](https://img.shields.io/badge/vue-35495E?&style=flat&logo=vue.js&logoColor=%4FC08D)](https://vuejs.org/)
-[![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)](https://angular.dev/)
-[![Docker](https://img.shields.io/badge/docker%20-%230db7ed?&style=flat&logo=docker&logoColor=white)](https://www.docker.com/)
-[![Mysql](https://img.shields.io/badge/mysql-grey?&style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![Mongodb](https://img.shields.io/badge/mongodb-yellowgreen?&style=flat&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![Git](https://img.shields.io/badge/git%20-%23F05033?&style=flat&logo=git&logoColor=white)](https://git-scm.com/)
-[![Github](https://img.shields.io/badge/github-grey?&style=flat&logo=github&logoColor=white)](https://github.com)
-[![Gitlab](https://img.shields.io/badge/gitlab-blueviolet?&style=flat&logo=gitlab&logoColor=orange)](https://about.gitlab.com/)
+### Languages
+<p><img src="https://skillicons.dev/icons?i=ts,js,php" alt="TypeScript, JavaScript, PHP"/></p>
 
+### Frameworks & libraries
+<p><img src="https://skillicons.dev/icons?i=vue,laravel,express,nodejs,react,angular,wordpress" alt="Vue, Laravel, Express, Node.js, React, Angular, WordPress"/></p>
 
+### Databases & tools
+<p><img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,git,github,gitlab" alt="MySQL, MongoDB, Docker, Git, GitHub, GitLab"/></p>
 
+---
 
+## $ current-processes
+
+| Process | Status |
+|:--|:--|
+| Vue.js development | In progress |
+| Laravel development | In progress |
+| PHP learning | Learning |
+
+---
+
+## $ git --stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mahmoud-alawad&show_icons=true&hide_border=true&bg_color=2C001E&title_color=E95420&icon_color=E95420&text_color=F7F4F2" height="165" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoud-alawad&layout=compact&hide_border=true&bg_color=2C001E&title_color=E95420&text_color=F7F4F2" height="165" alt="Most used languages"/>
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=mahmoud-alawad&hide_border=true&background=2C001E&ring=E95420&fire=E95420&currStreakLabel=F7F4F2&sideLabels=F7F4F2&dates=F7F4F2&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" width="70%"/>
+</div>
+
+---
+
+## $ connect
+
+<div align="center">
+  <a href="https://github.com/mahmoud-alawad">
+    <img src="https://img.shields.io/badge/GitHub-mahmoud--alawad-2C001E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
+  </a>
+</div>
+
+<div align="center">
+  <sub><code>Powered by curiosity · Styled with a little Ubuntu spirit ☺</code></sub>
+</div>
