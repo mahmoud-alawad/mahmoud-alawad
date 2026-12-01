@@ -41,6 +41,7 @@ mahmoud@ubuntu:~$ _
 |:--|:--|
 | Vue.js development | In progress |
 | Laravel development | In progress |
+| Node.js development | In progress |
 | PHP learning | Learning |
 
 ---
